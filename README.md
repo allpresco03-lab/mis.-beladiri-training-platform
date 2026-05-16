@@ -1,1 +1,1 @@
-# mis.-beladiri-training-platform
+#-beladiri-training-platform
